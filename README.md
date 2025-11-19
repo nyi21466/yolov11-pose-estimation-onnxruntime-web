@@ -1,6 +1,8 @@
 # Web Pose Estimation GUI using YOLOv11 in ONNX
 
+<div align="center">
 <img src="./preview.png" height=60% width=60%>
+</div>
 
 ## ✨ Features
 
@@ -48,6 +50,8 @@ cd yolo-pose-estimation-onnxruntime-web-web
 
 ```bash
 yarn install
+# or
+npm install
 ```
 
 ## 🚀 Running the Project
@@ -56,6 +60,8 @@ Start development server
 
 ```bash
 yarn dev
+# or
+npm start
 ```
 
 Build the project
