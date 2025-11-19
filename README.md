@@ -1,10 +1,10 @@
-# yolo object detect onnxruntime-web
+# Web Pose Estimation GUI using YOLOv11 in ONNX
 
 <img src="./preview.png" height=60% width=60%>
 
 ## ✨ Features
 
-This web application built on ONNX Runtime Web implements YOLO's object detection inference capabilities
+This web application built on ONNX Runtime Web implements YOLO's pose estimation inference capabilities
 
 - 👤 **Pose Estimation** - Track human keypoints and poses
 
